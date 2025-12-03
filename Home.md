@@ -14,4 +14,6 @@
 ## Github 
 - [Doku](https://docs.github.com/de)
 - [GitHub Markdown](https://docs.github.com/de/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+## Tools
+- [Piskel](https://www.piskelapp.com/) Piskel is a free online editor for animated sprites & pixel art
 
