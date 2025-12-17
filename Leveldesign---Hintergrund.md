@@ -7,8 +7,8 @@
 ### Messbar:
 - ist sichtbar im Spiel 
 - überprüfen ob der Hintergrund zum Level passt 
-- maximal 3-5 Level??
-- spezifische Hindernisse in einzelnen Level (Wüste = Kaktus, Wald = Ast, Vulkan = Löcher mit Lava...)
+- maximal 5 Level vorerst
+- spezifische Hindernisse in einzelnen Level (Wüste = Kaktus; Wald = Ast; Vulkan = Löcher mit Lava; Höhle = Steine, Stalaknieten...)
 ### Attraktiv:
 - schönes Design während des Spielerlebnises 
 - trägt zum kompletten Gesamtbild des Spiels bei und sorgt für angenehmeres spielen 
@@ -17,5 +17,5 @@
 ### Terminiert:
 - in den nächsten 3 Unterrichtsstunden 
 
-## Teilaufgaben:
+# Teilaufgaben:
 1. 
