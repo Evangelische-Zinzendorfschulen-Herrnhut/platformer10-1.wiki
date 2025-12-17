@@ -1,7 +1,7 @@
 ## SMARTe Ziele:
 
 * spezifisch:
-Dino, Fähigkeiten immer gleich, unterschiedliche Dinos, mit Coins kaufbar
+Dino, Fähigkeiten immer gleich: läuft automatisch (stetig), (doppel) springen, rollen; unterschiedliche Dinos; mit Coins kaufbar
 
 * messbar:
 ca. 15 verschiedene; skin fertig, wenn dieser perfekt aussieht
