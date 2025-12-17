@@ -1,3 +1,0 @@
-### Zielsetzung
-
-Wir 
