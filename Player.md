@@ -1,18 +1,18 @@
 ## SMARTe Ziele:
 
-spezifisch:
+* spezifisch:
 Dino, Fähigkeiten immer gleich, unterschiedliche Dinos, mit Coins kaufbar
 
-messbar:
+* messbar:
 ca. 15 verschiedene; skin fertig, wenn dieser perfekt aussieht
 
-attraktiv:
+* attraktiv:
 verschiedene Skins, für jede Gruppe (Alter, Geschlecht,...)
 
-realistisch:
+* realistisch:
 ist umsetzbar
 
-terminiert:
+* terminiert:
 3-4 Unterrichtsblöcke
 
 ## links:
