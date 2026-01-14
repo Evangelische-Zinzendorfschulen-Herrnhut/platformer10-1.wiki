@@ -22,9 +22,9 @@ ist umsetzbar
 - blau
 - gelb
 - pink
-- schwarz/ grau
 - türkis
-- braun/ orange
+- grau
+- orange
 
 
 ## Fähigkeiten des Players:
