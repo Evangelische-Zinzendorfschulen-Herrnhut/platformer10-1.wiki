@@ -1,1 +1,3 @@
-Dino Dash, Dino Gold Run, RunRax
+- Dino Dash
+- Dino Gold Run
+- RunRax
