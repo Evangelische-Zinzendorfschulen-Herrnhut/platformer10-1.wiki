@@ -23,7 +23,7 @@ ist umsetzbar
 - gelb
 - pink
 - türkis
-- grau
+- lila
 - orange
 
 
