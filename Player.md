@@ -15,5 +15,26 @@ ist umsetzbar
 * terminiert:
 3-4 Unterrichtsblöcke
 
-## links:
+
+## Farben:
+- rot
+- grün
+- blau
+- gelb
+- pink
+- schwarz/ grau
+- lila
+- türkis
+- braun
+- orange
+
+
+## Fähigkeiten des Players:
+- einfachhochsprung
+- doppelhochsprung
+- laufen
+- bücken/abrollen
+
+
+## Links:
 https://arks.itch.io/dino-characters
