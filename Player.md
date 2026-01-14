@@ -16,5 +16,4 @@ ist umsetzbar
 3-4 Unterrichtsblöcke
 
 ## links:
-https://pixramen.itch.io/2d-dino-character-velociraptor
 https://arks.itch.io/dino-characters
