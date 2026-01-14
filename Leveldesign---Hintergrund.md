@@ -17,5 +17,8 @@
 ### Terminiert:
 - in den nächsten 3 Unterrichtsstunden 
 
-# Teilaufgaben:
-1. 
+# Prototyp:  
+- Levelhintergrund --> unterschiedliche Hintergründe für verschiedene Level (Themen)
+- auf Zeit das Level schaffen 
+- Spieler läuft immer und stoppt nicht --> schwieriger zu schaffen 
+https://www.youtube.com/watch?v=SfaMrMkX2k4&list=PLfcCiyd_V9GE0rsNZtARjgwXnldt4_Gu6&index=7 
