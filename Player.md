@@ -4,7 +4,7 @@
 Dino, Fähigkeiten immer gleich: läuft automatisch (stetig), (doppel) springen, rollen; unterschiedliche Dinos; mit Coins kaufbar
 
 * messbar:
-ca. 15 verschiedene; skin fertig, wenn dieser perfekt aussieht
+ca. 8 verschiedene; skin fertig, wenn dieser perfekt aussieht
 
 * attraktiv:
 verschiedene Skins, für jede Gruppe (Alter, Geschlecht,...)
@@ -23,10 +23,8 @@ ist umsetzbar
 - gelb
 - pink
 - schwarz/ grau
-- lila
 - türkis
-- braun
-- orange
+- braun/ orange
 
 
 ## Fähigkeiten des Players:
