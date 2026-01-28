@@ -6,3 +6,5 @@ https://www.youtube.com/watch?v=LOhfqjmasi0 (Wie Spieler Münzen einsammeln kön
 Drei verschieden Münzen und eine Truhe. 
 Münzen werden von Spieler eingesammelt. 
 In der Truhe sind mehrere Münzen.   
+
+Skript zum Einsammeln der Münze: res://coin.gd
