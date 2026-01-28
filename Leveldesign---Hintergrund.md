@@ -23,3 +23,4 @@
 - Spieler läuft immer und stoppt nicht --> schwieriger zu schaffen 
 https://www.youtube.com/watch?v=SfaMrMkX2k4&list=PLfcCiyd_V9GE0rsNZtARjgwXnldt4_Gu6&index=7 
 https://www.youtube.com/watch?v=7d-QnClKoSk --> wichtig Camerafolgung
+https://www.youtube.com/watch?v=XAfngvjZoGA --> Höhe und breite (4:14)
