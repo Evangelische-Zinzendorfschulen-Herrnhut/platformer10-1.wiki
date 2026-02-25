@@ -10,4 +10,3 @@ In der Truhe sind mehrere Münzen.
 Skript zum Einsammeln der Münze: res://coin.gd
 
 
-<img width="453" height="78" alt="coins-chests-etc-2-0-noborders" src="https://github.com/user-attachments/assets/37408ca7-1048-4e6a-9025-3ca2039b28df" />
