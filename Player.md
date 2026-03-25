@@ -4,16 +4,20 @@
 Dino, Fähigkeiten immer gleich: läuft automatisch (stetig), (doppel) springen, rollen; unterschiedliche Dinos; mit Coins kaufbar
 
 * messbar:
-ca. 8 verschiedene; skin fertig, wenn dieser perfekt aussieht
+- 3-6 verschiedene Farben
+- Skin ist fertig, wenn: 
+  - dieser laufen & springen kann
+  - die Farbe passend ist
 
 * attraktiv:
-verschiedene Skins, für jede Gruppe (Alter, Geschlecht,...)
+- verschieden farbige Skins
+- für verschiedene Gruppe was dabei ist (Alter, Geschlecht,...)
 
 * realistisch:
-ist umsetzbar
+- ist umsetzbar
 
 * terminiert:
-3-4 Unterrichtsblöcke
+- Umsetzung in 4-5 Unterrichtsblöcken
 
 
 ## Farben:
@@ -28,6 +32,7 @@ ist umsetzbar
 
 
 ## Fähigkeiten des Players:
+- stehen (mit Animation)
 - einfachhochsprung
 - doppelhochsprung
 - laufen
