@@ -1,7 +1,13 @@
 ## SMARTe Ziele:
 
 * spezifisch:
-Dino, Fähigkeiten immer gleich: läuft automatisch (stetig), (doppel) springen, rollen; unterschiedliche Dinos; mit Coins kaufbar
+- Dino(s)
+- Fähigkeiten immer gleich: 
+  - läuft automatisch (stetig)
+  - (doppel) springen
+  - rollen
+- unterschiedliche Dinos
+- mit Coins kaufbar
 
 * messbar:
 - 3-6 verschiedene Farben
