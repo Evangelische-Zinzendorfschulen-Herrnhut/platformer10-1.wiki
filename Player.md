@@ -48,3 +48,5 @@
 ## Links:
 https://arks.itch.io/dino-characters
 https://demching.itch.io/dino-family
+
+https://www.bing.com/videos/riverview/relatedvideo?q=changing%20color%20of%20player%20godot&mid=7A5FA714943B324843CA7A5FA714943B324843CA&ajaxhist=0
