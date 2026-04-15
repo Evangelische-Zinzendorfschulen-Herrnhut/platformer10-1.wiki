@@ -26,7 +26,7 @@
 - Umsetzung in 4-5 Unterrichtsblöcken
 
 
-## Farben:
+## Farben: 
 - rot
 - grün
 - blau
@@ -36,13 +36,13 @@
 - lila
 - orange
 
+- wenn Zeit bis zum Schuljahresende nicht reicht, bleiben wir bei einem Player
 
 ## Fähigkeiten des Players:
 - stehen (mit Animation)
 - einfachhochsprung
 - doppelhochsprung
 - laufen
-- bücken/abrollen
 
 
 ## Links:
