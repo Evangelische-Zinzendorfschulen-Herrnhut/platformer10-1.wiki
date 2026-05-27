@@ -10,5 +10,5 @@
 
 - Nina + Felicitas + Jakob + Jannick --> Levels/ Hintergründe
 
-- Adana + Sophie (Stella + Selma) --> UI (User Interface)
+- Adana + Sophie + Stella + Selma --> UI (User Interface)
 
