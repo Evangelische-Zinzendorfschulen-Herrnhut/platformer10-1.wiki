@@ -24,6 +24,6 @@
 - muss Münzen einsammeln um Punkte zu erzielen
 - Hindernisse müssen überwunden werden --> sonst Levelneustart
 
-
+# Wichtige Tutorials: 
 https://www.youtube.com/watch?v=7d-QnClKoSk --> wichtig Camerafolgung
 https://www.youtube.com/watch?v=XAfngvjZoGA --> Höhe und breite (4:14)
