@@ -64,11 +64,11 @@
   - Grundlagen aus Unterricht
   - eigene Ergänzungen (Farbwechsel, Doppelsprung,...) mit YouTube Videos (als Inspiration/Tutorial) & KI (OpenAI,...)
 
-Ergebnis:
+## Ergebnis:
  - Player (Dino) kann durch Tasten (F1, F2,...) Farbe wechseln nach Vorliebe
  - Player kann Stehen, Laufen, Springen und Doppel-Springen
 
-Eigene Reflexion (von Deborah & Natalia):
+## Eigene Reflexion (von Deborah & Natalia):
 - Freude am selbständigem Arbeiten (sobald Thema, Inhalte, Strukturen, Aufbau,... verstanden wurden)
 - kreativer Unterricht
 - Zufriedenheit mit Endergebnis 
