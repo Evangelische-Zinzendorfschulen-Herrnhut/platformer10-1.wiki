@@ -21,6 +21,6 @@
 - Levelhintergrund --> unterschiedliche Hintergründe für verschiedene Level (Themen)
 - auf Zeit das Level schaffen 
 - Spieler kann selber entscheiden wann man läuft und stoppt
-https://www.youtube.com/watch?v=SfaMrMkX2k4&list=PLfcCiyd_V9GE0rsNZtARjgwXnldt4_Gu6&index=7 
+
 https://www.youtube.com/watch?v=7d-QnClKoSk --> wichtig Camerafolgung
 https://www.youtube.com/watch?v=XAfngvjZoGA --> Höhe und breite (4:14)
