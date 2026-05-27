@@ -57,7 +57,7 @@
 
 
 ## Prozess:
-- Charackter-Pack downloaden + in Godot eindefügt
+- Charackter-Pack gedownloadet + in Godot eindefügt
 - Nodes & Szenen erstellt
 (- Player in verschiedenen Farben erstellt -> nicht genutzt)
 - Player animiert durch Skript 
