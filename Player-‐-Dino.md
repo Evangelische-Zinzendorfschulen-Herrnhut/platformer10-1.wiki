@@ -72,7 +72,7 @@
   - nach eigener Vorliebe des Spielers jederzeit wechselbar 
 
 ## Eigene Reflexion (von Deborah & Natalia):
-+
+### +
 - interessante Themen & Inhalte
 - Freude am selbständigem Arbeiten (sobald Thema, Inhalte, Strukturen, Aufbau,... verstanden wurden)
 - kreativer Unterricht
@@ -80,7 +80,7 @@
 - Spaß am eigenen Schaffen 
 - zeitlich gut schaffbar
 
--
+### -
 - Schwierigkeiten bei eigener Einarbeitung 
 - viel Selbsterarbeitung (durch Videos, Internet & KI)
 - teils fehlende Grundlagen / grundlegendes Verständnis (zu Beginn)
