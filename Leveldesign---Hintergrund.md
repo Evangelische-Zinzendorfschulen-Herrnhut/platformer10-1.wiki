@@ -42,4 +42,4 @@
 
 
 
-# Zip Dateien für bisherige Stände:
+# Bisherige Ergebnisse:
