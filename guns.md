@@ -1,4 +1,4 @@
-### **Zielsetzung:**
+# **Zielsetzung:**
 --> Wir möchten eine Waffe programmieren die dem Mauszeiger folgt und beim Betätigen der linke Maustaste schießt.  
 
 ## **Spezifisch:**
