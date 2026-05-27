@@ -28,3 +28,4 @@
 - https://www.youtube.com/watch?v=7d-QnClKoSk --> wichtig Kameraverfolgung
 - https://www.youtube.com/watch?v=XAfngvjZoGA --> Höhe und breite (4:14) für Kameraverfolgung
 - https://www.youtube.com/watch?v=FuIn_1aK7rM --> Levelübergang
+- https://www.youtube.com/watch?v=owUcJ_Ai5pk --> Charakter kann im Level laufen und springen
