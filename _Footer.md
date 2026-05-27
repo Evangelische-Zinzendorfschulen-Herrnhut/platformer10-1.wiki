@@ -20,5 +20,5 @@
 ## **Terminiert:**
 - letzte Unterrichtsstunde
 
-### **Prototyp:**
+# **Prototyp:**
 - Waffe folgt Mauszeiger und schießt beim klicken:
