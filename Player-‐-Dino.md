@@ -23,6 +23,12 @@
 ### terminiert:
 - Umsetzung in 4-5 Unterrichtsblöcken
 
+## Fähigkeiten des Players:
+- stehen (mit Animation)
+- laufen
+- einfachhochsprung
+- doppelhochsprung
+
 
 ## Farben: 
 - grün (F1)
@@ -35,12 +41,6 @@
 - dunkel grün (F10)
 - dunkel lila (F11)
 - pink (Original) (F12)
-
-## Fähigkeiten des Players:
-- stehen (mit Animation)
-- einfachhochsprung
-- doppelhochsprung
-- laufen
 
 
 ## Links zur Erarbeitung:
