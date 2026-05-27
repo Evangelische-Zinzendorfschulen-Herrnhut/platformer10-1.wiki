@@ -1,2 +1,2 @@
 # **Zielsetzung:**
-Dino - jump and Run
+Dino - Jump and Run
