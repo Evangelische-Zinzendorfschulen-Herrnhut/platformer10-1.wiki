@@ -5,15 +5,13 @@
 - Fähigkeiten immer gleich: 
   - läuft automatisch (stetig)
   - (doppel) springen
-  - rollen
-- unterschiedliche Dinos
-- mit Coins kaufbar
+- unterschiedlich farbige Dinos
 
 * messbar:
-- 3-6 verschiedene Farben
+- ca. 10 verschiedene Farben
 - Skin ist fertig, wenn: 
   - dieser laufen & springen kann
-  - die Farbe passend ist
+  - die Farbe einfach wählbar ist
 
 * attraktiv:
 - verschieden farbige Skins
@@ -27,16 +25,16 @@
 
 
 ## Farben: 
-- rot
-- grün
-- blau
-- gelb
-- pink
-- türkis
-- lila
-- orange
-
-- wenn Zeit bis zum Schuljahresende nicht reicht, bleiben wir bei einem Player
+- grün (F1)
+- blau (F2)
+- gold (F3)
+- orange (F4)
+- lavendel (F5)
+- dunkel rot (F6)
+- türkis (F7)
+- dunkel grün (F10)
+- dunkel lila (F11)
+- pink (Original) (F12)
 
 ## Fähigkeiten des Players:
 - stehen (mit Animation)
