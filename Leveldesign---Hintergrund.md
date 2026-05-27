@@ -24,10 +24,14 @@
 - muss Münzen einsammeln um Punkte zu erzielen
 - Hindernisse müssen überwunden werden --> sonst Levelneustart
 
+
+
 # Tile Sets und Hintergründe:
 - https://sanctumpixel.itch.io/forest-lite-pixel-art-tileset --> Landschaft in den Bergen
 - https://raou.itch.io/dark-dun --> Burg
 - https://kauzz.itch.io/kpc --> Höhle
+
+
 
 # Wichtige Tutorials und Links: 
 - https://www.youtube.com/watch?v=7d-QnClKoSk --> wichtig Kameraverfolgung
@@ -35,5 +39,7 @@
 - https://www.youtube.com/watch?v=FuIn_1aK7rM --> Levelübergang
 - https://www.youtube.com/watch?v=owUcJ_Ai5pk --> Charakter kann im Level laufen und springen
 - https://www.youtube.com/watch?v=2o_IiotMnls --> allgemeine Hilfen zum Arbeiten mit Tile Sets
+
+
 
 # Zip Dateien für bisherige Stände:
