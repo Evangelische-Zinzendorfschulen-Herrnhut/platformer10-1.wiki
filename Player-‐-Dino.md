@@ -79,6 +79,7 @@
 - Spaß am eigenen Schaffen 
 - zeitlich gut schaffbar
 
+
 - Schwierigkeiten bei eigener Einarbeitung 
 - viel Selbsterarbeitung (durch Videos, Internet & KI)
 - teils fehlende Grundlagen / grundlegendes Verständnis (zu Beginn)
