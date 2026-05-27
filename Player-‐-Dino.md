@@ -21,7 +21,7 @@
 - ist umsetzbar
 
 ### terminiert:
-- Umsetzung in 4-5 Unterrichtsblöcken
+- Umsetzung in 4-5 Unterrichtsblöcken (vorgenommen)
 
 ## Fähigkeiten des Players:
 - stehen (mit Animation)
