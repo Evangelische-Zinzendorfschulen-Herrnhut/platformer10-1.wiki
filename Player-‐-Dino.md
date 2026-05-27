@@ -58,7 +58,7 @@
 
 ## Prozess:
 - Charackter-Pack gedownloadet + in Godot eindefügt
-- Nodes & Szenen erstellt
+- Nodes & Szenen erstellt (in Godot)
 - Prototyp: Player in verschiedenen Farben erstellt -> nicht genutzt
 - Player animiert durch Skript 
   - Grundlagen aus Unterricht
