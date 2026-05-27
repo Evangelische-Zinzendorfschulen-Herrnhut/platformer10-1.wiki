@@ -8,7 +8,7 @@
 - ist sichtbar im Spiel 
 - überprüfen ob der Hintergrund zum Level passt 
 - maximal 4 Level vorerst
-- spezifische Gestaltungselemente für die verschiedenen Level (Bäume, Steine, Felsen, Eis, Fakeln, Säulen...)
+- spezifische Gestaltungselemente für die verschiedenen Level (Bäume, Steine, Felsen, Eis, Fackeln, Säulen...)
 ### Attraktiv:
 - schönes Design während des Spielerlebnises 
 - trägt zum kompletten Gesamtbild des Spiels bei und sorgt für angenehmeres spielen 
