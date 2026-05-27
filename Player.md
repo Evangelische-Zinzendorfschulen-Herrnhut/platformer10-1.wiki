@@ -65,17 +65,20 @@
   - eigene Ergänzungen (Farbwechsel, Doppelsprung,...) mit YouTube Videos (als Inspiration/Tutorial) & KI (OpenAI,...)
 
 ## Ergebnis:
- - Player (Dino) kann durch Tasten (F1, F2,...) Farbe wechseln nach Vorliebe
- - Player kann Stehen, Laufen, Springen und Doppel-Springen
+- Player (Dino) kann Stehen, Laufen, Springen und Doppel-Springen 
+  - durch Pfeil-Tasten & A + D nach rechts & links
+  - durch Space- & S-Taste springen (einfach & doppel)
+- Player kann durch Tasten (F1 - F7, F10 - F12) Farbe wechseln
+  - nach eigener Vorliebe des Spielers jederzeit wechselbar 
 
 ## Eigene Reflexion (von Deborah & Natalia):
+- interessante Themen & Inhalte
 - Freude am selbständigem Arbeiten (sobald Thema, Inhalte, Strukturen, Aufbau,... verstanden wurden)
 - kreativer Unterricht
-- Zufriedenheit mit Endergebnis 
-- interessante Themen & Inhalte
+- Zufriedenheit mit Endergebnis
+- Spaß am eigenen Schaffen 
+- zeitlich gut schaffbar
 
-- Schwierigkeiten bei Einarbeitung 
+- Schwierigkeiten bei eigener Einarbeitung 
 - viel Selbsterarbeitung (durch Videos, Internet & KI)
-- teils fehlende Grundlagen / grundlegendes Verständnis 
-- 
-
+- teils fehlende Grundlagen / grundlegendes Verständnis (zu Beginn)
