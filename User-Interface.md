@@ -22,15 +22,15 @@ Attraktiv:
 - wirkt nicht überladen, sondern modern und übersichtlich 
 
 Realisitsch:
-- kann mit unseren vrohandenen Kenntnissen und Tools umgesetzt werden
+- kann mit unseren vorhandenen Kenntnissen und Tools umgesetzt werden
 - einfache Grafiken und Icons statt aufwendiger Animation
 - Fokus auf Funktionalität und Klarheit
 
 Terminiert:
-- Umsetzung in dem nächsten 3 Unterrichtsstunden 
+- Umsetzung bis zum Schuljahres Ende 
 
 Prototyp:
-- einfaches HUD (Leben, Punkte, Zeit)
+- einfaches HUD (Leben, Punkte, )
 - Startmenü mit Start - Button
 - Pause - Menü mit weiter und Beenden
 Game-over-Screen mit Neustart-Option
