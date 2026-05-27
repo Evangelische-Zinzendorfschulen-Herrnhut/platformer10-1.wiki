@@ -1,26 +1,26 @@
 ## SMARTe Ziele:
 
-* spezifisch:
+### spezifisch:
 - Dino(s)
 - Fähigkeiten immer gleich: 
   - läuft automatisch (stetig)
   - (doppel) springen
 - unterschiedlich farbige Dinos
 
-* messbar:
+### messbar:
 - ca. 10 verschiedene Farben
 - Skin ist fertig, wenn: 
   - dieser laufen & springen kann
   - die Farbe einfach wählbar ist
 
-* attraktiv:
+### attraktiv:
 - verschieden farbige Skins
 - für verschiedene Gruppe was dabei ist (Alter, Geschlecht,...)
 
-* realistisch:
+### realistisch:
 - ist umsetzbar
 
-* terminiert:
+### terminiert:
 - Umsetzung in 4-5 Unterrichtsblöcken
 
 
