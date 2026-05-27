@@ -24,6 +24,9 @@
 - muss Münzen einsammeln um Punkte zu erzielen
 - Hindernisse müssen überwunden werden --> sonst Levelneustart
 
+# Tile Sets und Hintergründe:
+- 
+
 # Wichtige Tutorials und Links: 
 - https://www.youtube.com/watch?v=7d-QnClKoSk --> wichtig Kameraverfolgung
 - https://www.youtube.com/watch?v=XAfngvjZoGA --> Höhe und breite (4:14) für Kameraverfolgung
