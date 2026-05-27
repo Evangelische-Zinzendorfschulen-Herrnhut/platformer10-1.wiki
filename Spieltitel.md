@@ -1,5 +1,3 @@
-Vorschläge:
-
 - Dino Dash
-- Dino Gold Run
-- RunRax
+
+kurz, englisch, prägnant -> soll die Aufmerksamkeit wecken
