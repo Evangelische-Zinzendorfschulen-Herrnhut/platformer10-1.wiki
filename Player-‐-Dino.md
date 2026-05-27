@@ -59,7 +59,7 @@
 ## Prozess:
 - Charackter-Pack gedownloadet + in Godot eindefügt
 - Nodes & Szenen erstellt
-(- Player in verschiedenen Farben erstellt -> nicht genutzt)
+- Prototyp: Player in verschiedenen Farben erstellt -> nicht genutzt
 - Player animiert durch Skript 
   - Grundlagen aus Unterricht
   - eigene Ergänzungen (Farbwechsel, Doppelsprung,...) mit YouTube Videos (als Inspiration/Tutorial) & KI (OpenAI,...)
