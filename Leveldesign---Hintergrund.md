@@ -60,7 +60,10 @@ om/watch?v=2o_IiotMnls --> allgemeine Hilfen zum Arbeiten mit Tile Sets
 
 --> Charakter der Laufen und Springen kann, Start der Burg, Mit Levelübergang (wenn man in der Burg am letzten Tor "enter" drückt kommt man zum nächsten Level) (letztes Level des Spiels)
 
-
+# weitere Informationen: 
+Levelübergang wie beim letzten Level soll überall angewendet werden, bisher ist er noch nicht überall vorhanden. Wir konnten die Level leider noch nicht zusammenfügen aber bei allen Leveln die gleichen Einstellungen für das Springen und Laufen einrichten. 
+Außerdem wurde der Anfangsbereich schon angefangen, diesen konnten wir aber noch nicht hochladen. 
+Was uns jetzt noch fehlt sind die Animationen für den Tod, wenn man zum Beispiel aus der Map fällt und das zusammenfügen aller Level zu einem kompletten Spiel. 
 
 
 
