@@ -86,4 +86,4 @@
 - viel Selbsterarbeitung (durch Videos, Internet & KI)
 - teils fehlende Grundlagen / grundlegendes Verständnis (zu Beginn)
 
-beendet am 11.06.2026
+(beendet am 11.06.2026)
