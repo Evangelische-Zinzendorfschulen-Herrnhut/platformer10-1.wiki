@@ -38,14 +38,30 @@
 - https://www.youtube.com/watch?v=XAfngvjZoGA --> Höhe und breite (4:14) für Kameraverfolgung
 - https://www.youtube.com/watch?v=FuIn_1aK7rM --> Levelübergang
 - https://www.youtube.com/watch?v=owUcJ_Ai5pk --> Charakter kann im Level laufen und springen
-- https://www.youtube.com/watch?v=2o_IiotMnls --> allgemeine Hilfen zum Arbeiten mit Tile Sets
+- https://www.youtube.c
+om/watch?v=2o_IiotMnls --> allgemeine Hilfen zum Arbeiten mit Tile Sets
 
 
 
 # Bisherige Ergebnisse:
+[ice_level.zip](https://github.com/user-attachments/files/28840495/ice_level.zip)
+
+--> Charakter der Laufen und Springen kann, Start des Spiels, noch kein Levelübergang (erstes Level des Spiels)
+
+[plains-level.zip](https://github.com/user-attachments/files/28840432/plains-level.zip)
+
+--> Charakter der Laufen und Springen kann, Start der Grassfläche und Ende (ohne) Levelübergang zu der Höhle als nächstes Level (zweites Level)
+
+[LevelHöhleUnfertig.zip](https://github.com/user-attachments/files/28840550/LevelHohleUnfertig.zip)
+
+--> Charakter der Springen und Laufen kann, Anfang des Übergangs vom Level 2 zu Level 3 (unfertig) und das dritte Höhlen Level (drittes Level)
+
 [Level_Burg.zip](https://github.com/user-attachments/files/28840272/Level_Burg.zip)
 
---> Charakter der Laufen und Springen kann, Start der Burg, Mit Levelübergang (wenn man in der Burg am letzten Tor "enter" drückt gelangt man zum               nächsten Level)
+--> Charakter der Laufen und Springen kann, Start der Burg, Mit Levelübergang (wenn man in der Burg am letzten Tor "enter" drückt kommt man zum nächsten Level) (letztes Level des Spiels)
 
-- [Level 3 Höhle .zip](https://github.com/user-attachments/files/28303292/Level.3.Hohle.zip)
+
+
+
+
 
