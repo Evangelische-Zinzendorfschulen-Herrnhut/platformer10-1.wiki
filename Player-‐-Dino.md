@@ -28,6 +28,7 @@
 - laufen
 - einfachhochsprung
 - doppelhochsprung
+- dreifachhocchsprung
 
 
 ## Farben: 
@@ -67,7 +68,7 @@
 ## Ergebnis:
 - Player (Dino) kann Stehen, Laufen, Springen und Doppel-Springen 
   - durch Pfeil-Tasten & A + D nach rechts & links
-  - durch Space- & S-Taste springen (einfach & doppel)
+  - durch Space- & S-Taste springen (einfach, doppel, dreifach)
 - Player kann durch Tasten (F1 - F7, F10 - F12) Farbe wechseln
   - nach eigener Vorliebe des Spielers jederzeit wechselbar 
 
