@@ -15,7 +15,7 @@
 ### Realistisch:
 - kann umgesetzt werden auch mit unseren vorhandenen Mitteln 
 ### Terminiert:
-- in den nächsten 3 Unterrichtsstunden 
+- bis zum Ende des Schuljahres
 
 # Prototyp:  
 - Levelhintergrund --> unterschiedliche Hintergründe für verschiedene Level (Themen)
